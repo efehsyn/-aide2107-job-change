@@ -1,0 +1,4 @@
+version,k (smallest group),unique people (group size 1),people in groups smaller than 5,number of groups
+original,1,3201,7062,5436
+generalised,1,28,110,188
+generalised + suppression (k>=5),5,0,0,128

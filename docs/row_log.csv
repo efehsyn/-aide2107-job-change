@@ -1,0 +1,6 @@
+step,rows,removed,reason
+0. raw,19158,0,original aug_train.csv
+1. fix types,19158,0,no rows removed – only formats changed
+2. missing values,19158,0,"no rows removed – 'Unknown' for categorical, NaN kept for numeric"
+3. duplicates,19158,0,"removed 0: no exact duplicate rows, no duplicate enrollee_id; 49 same-profile rows kept (different people)"
+4. curated,19158,0,"no rows removed – dropped columns enrollee_id, city"
