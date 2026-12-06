@@ -30,7 +30,7 @@ The 2-page report is submitted separately (Google Classroom). AI use is document
 ## How to run
 1. Open Google Colab, then run in a cell:
    ```
-   !git clone https://github.com/<user>/<repo>.git
+   !git clone https://github.com/efehsyn/-aide2107-job-change.git
    %cd <repo>
    ```
 2. Run the notebooks in order:
