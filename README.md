@@ -31,7 +31,7 @@ The 2-page report is submitted separately (Google Classroom). AI use is document
 1. Open Google Colab, then run in a cell:
    ```
    !git clone https://github.com/efehsyn/-aide2107-job-change.git
-   %cd <repo>
+   %cd ./-aide2107-job-change
    ```
 2. Run the notebooks in order:
    | Notebook | Task | Output |
